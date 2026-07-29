@@ -12,9 +12,9 @@ function App() {
       <Header />
       <main>
         <Welcome />
-        <Agents />
-        <History />
         <Apartments />
+        <History />
+        <Agents />
       </main>
       <Footer />
     </>

@@ -3,7 +3,7 @@ function Header() {
     <header className="header">
       <div className="headerContainer">
         <a href="#inicio" className="logo">
-          Piso<span>U</span>
+          Coliving<span>Campus</span>
         </a>
         <nav className="nav">
           <a href="#inicio">Inicio</a>
