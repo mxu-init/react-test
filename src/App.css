@@ -185,11 +185,15 @@ section {
 
 /* ===== Welcome (Bienvenida) ===== */
 .welcome {
-  background:
+  /* background:
     radial-gradient(circle at 25% 15%, rgba(192, 136, 41, 0.35), transparent 42%),
-    linear-gradient(160deg, var(--color-dusk) 0%, #141828 100%);
+    linear-gradient(160deg, var(--color-dusk) 0%, #141828 100%); */
   text-align: center;
   padding: 130px 24px;
+  background-image: linear-gradient(rgba(35, 42, 66, 0.75), rgba(20, 24, 40, 0.85)), url('./assets/img/coliving_welcome.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .welcomeContainer {
